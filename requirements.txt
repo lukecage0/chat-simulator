@@ -1,0 +1,27 @@
+# Core dependencies
+numpy
+pandas
+
+# Transformers and related libraries
+transformers
+datasets
+peft
+
+# Bits and bytes library for efficient training
+bitsandbytes
+
+# PyTorch with CUDA support
+torch==2.0.1+cu124
+torchvision==0.15.2+cu124
+torchaudio==2.0.2+cu124 -f https://download.pytorch.org/whl/cu124
+
+# Experiment tracking with Weights and Biases
+wandb
+
+# Sentence transformers for embeddings
+sentence-transformers
+
+# Additional optional tools for data handling and ML workflows
+scikit-learn
+matplotlib
+seaborn
